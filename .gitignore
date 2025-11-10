@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+crew_env/
+*.env
+
+# API keys / credentials
+*.key
+*.json
